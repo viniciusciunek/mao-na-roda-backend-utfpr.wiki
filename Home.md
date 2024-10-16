@@ -1,6 +1,6 @@
 **Mão na Roda**
 
-"**Mão na Roda**" é um sistema projetado para facilitar a vida tanto de quem conserta quanto de quem precisa consertar seus veículos. Muitas oficinas enfrentam dificuldades para organizar orçamentos, controlar estoque de peças e acompanhar o fluxo de trabalho de forma eficiente. Por outro lado, os clientes muitas vezes não têm clareza sobre o andamento dos serviços ou sobre os custos envolvidos. O "Mão na Roda" resolve esses problemas com uma plataforma fácil de usar que organiza o dia a dia das oficinas e mantém os clientes informados.
+"**Mão na Roda**" é um sistema projetado para facilitar a vida tanto de quem conserta quanto de quem precisa consertar seus veículos. Muitas oficinas enfrentam dificuldades para organizar orçamentos, controlar estoque de peças e acompanhar o fluxo de trabalho de forma eficiente. Por outro lado, os clientes muitas vezes não têm clareza sobre o andamento dos serviços ou sobre os custos envolvidos.
 
 A escolha desse tema vem da minha própria experiência trabalhando em uma oficina, onde vivenciei as dificuldades em gerenciar o fluxo de trabalho de forma organizada e eficiente. O uso de métodos manuais para controlar orçamentos e estoque gera atrasos, erros e insatisfação dos clientes. Com o "Mão na Roda", pretendemos digitalizar esses processos, trazendo mais agilidade e transparência para o setor.
 
