@@ -8,3 +8,5 @@ A escolha desse tema vem da minha própria experiência trabalhando em uma ofici
 # Sumário
 
 1. [Descrição do Sistema](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Descri%C3%A7%C3%A3o-do-Sistema)
+2. [Impacto Esperado](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Impacto-Esperado)
+3. [Requisitos Técnicos](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Requisitos-T%C3%A9cnicos)
