@@ -9,4 +9,5 @@ A escolha desse tema vem da minha própria experiência trabalhando em uma ofici
 1. [Apresentação](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Apresenta%C3%A7%C3%A3o) 
 2. [Descrição do Sistema](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Descri%C3%A7%C3%A3o-do-Sistema)
 3. [Impacto Esperado](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Impacto-Esperado)
-4. [Requisitos Técnicos](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Requisitos-T%C3%A9cnicos)
+4. [Modelagem Banco de Dados](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Modelagem-Banco-de-Dados)
+5. [Requisitos Técnicos](https://github.com/viniciusciunek/mao-na-roda-backend-utfpr/wiki/Requisitos-T%C3%A9cnicos)
